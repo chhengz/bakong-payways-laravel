@@ -1,0 +1,2 @@
+laravel new
+composer require khqr-gateway/bakong-khqr-php
